@@ -1,0 +1,7 @@
+{
+  "name": "OtoRecord",
+  "description": "AI-powered medical record generator for Otorhinolaryngologists with smart recording and automated clinical reasoning.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
